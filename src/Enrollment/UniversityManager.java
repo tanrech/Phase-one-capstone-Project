@@ -20,10 +20,12 @@ public class UniversityManager {
     }
 
     public void setStudents(List<Student> students) {
+
         this.students = students;
     }
 
     public List<Student> getStudents() {
+
         return students;
     }
 
@@ -34,6 +36,7 @@ public class UniversityManager {
     }
 
     public void createCourse(Course course) {
+
         courses.add(course);
     }
 

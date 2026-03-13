@@ -109,7 +109,7 @@ public class Main {
 
 
     private static void showMenu() {
-        System.out.println("\n===== STUDENT MANAGEMENT SYSTEM =====");
+        System.out.println("\n===== UNIVERSITY MANAGEMENT SYSTEM =====");
         System.out.println("1. Register Student");
         System.out.println("2. Create Course");
         System.out.println("3. Enroll in Course");
